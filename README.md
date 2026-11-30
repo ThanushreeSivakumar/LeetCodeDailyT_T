@@ -6,6 +6,7 @@ Serving daily algorithms because Big Tech isn’t going to hire me for my person
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0682-baseball-game](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0682-baseball-game/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [1470-shuffle-the-array](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/1470-shuffle-the-array/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/1920-build-array-from-permutation/) | Easy |
@@ -16,5 +17,10 @@ Serving daily algorithms because Big Tech isn’t going to hire me for my person
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0682-baseball-game](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0682-baseball-game/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/1920-build-array-from-permutation/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0682-baseball-game](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0682-baseball-game/) | Easy |
 <!---LeetCode Topics End-->
