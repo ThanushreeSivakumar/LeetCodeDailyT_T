@@ -8,8 +8,13 @@ Serving daily algorithms because Big Tech isn’t going to hire me for my person
 | ------- | ------- |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [1470-shuffle-the-array](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/1470-shuffle-the-array/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/1920-build-array-from-permutation/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1920-build-array-from-permutation](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/1920-build-array-from-permutation/) | Easy |
 <!---LeetCode Topics End-->
