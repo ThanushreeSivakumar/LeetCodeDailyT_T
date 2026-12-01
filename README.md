@@ -23,4 +23,16 @@ Serving daily algorithms because Big Tech isn’t going to hire me for my person
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0682-baseball-game](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0682-baseball-game/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0392-is-subsequence](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0392-is-subsequence/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0392-is-subsequence](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0392-is-subsequence/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0392-is-subsequence](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0392-is-subsequence/) | Easy |
 <!---LeetCode Topics End-->
