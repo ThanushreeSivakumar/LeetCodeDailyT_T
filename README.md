@@ -19,10 +19,12 @@ Serving daily algorithms because Big Tech isn’t going to hire me for my person
 | ------- | ------- |
 | [0682-baseball-game](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0682-baseball-game/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/1920-build-array-from-permutation/) | Easy |
+| [3174-clear-digits](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/3174-clear-digits/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0682-baseball-game](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0682-baseball-game/) | Easy |
+| [3174-clear-digits](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/3174-clear-digits/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -31,6 +33,7 @@ Serving daily algorithms because Big Tech isn’t going to hire me for my person
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0392-is-subsequence](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0392-is-subsequence/) | Easy |
+| [3174-clear-digits](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/3174-clear-digits/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
