@@ -33,6 +33,7 @@ Serving daily algorithms because Big Tech isn’t going to hire me for my person
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0383-ransom-note](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0383-ransom-note/) | Easy |
 | [0392-is-subsequence](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0392-is-subsequence/) | Easy |
 | [3174-clear-digits](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/3174-clear-digits/) | Easy |
 ## Dynamic Programming
@@ -56,4 +57,12 @@ Serving daily algorithms because Big Tech isn’t going to hire me for my person
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0877-stone-game/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0383-ransom-note](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0383-ransom-note/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0383-ransom-note](https://github.com/ThanushreeSivakumar/LeetCodeDailyT_T/tree/main/0383-ransom-note/) | Easy |
 <!---LeetCode Topics End-->
